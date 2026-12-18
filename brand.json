@@ -1,0 +1,12 @@
+{
+  "name": "OpenScriptToEdit",
+  "slug": "openscripttoedit",
+  "tagline": "Convert a final script into scene-wise editor instructions with overlays and transitions.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "related_page": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "primary": "#ca8a04",
+  "accent": "#fef9c3",
+  "initials": "OS"
+}
